@@ -1,0 +1,5 @@
+{
+  "name": "FIDE Rating Calculator",
+  "description": "Calculate your FIDE rating change based on game results and K-factor.",
+  "requestFramePermissions": []
+}
